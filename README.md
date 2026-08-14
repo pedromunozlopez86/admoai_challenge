@@ -4,10 +4,10 @@ Lane A implementation for the UX and interface-depth take-home challenge.
 
 ## Run locally
 
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 Open `http://localhost:3000/create` for the empty draft flow or `http://localhost:3000/edit/export-existing-001` for the seeded edit flow.
 
